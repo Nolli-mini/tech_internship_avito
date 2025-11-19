@@ -1,1 +1,0 @@
-# tech_internship_avito
