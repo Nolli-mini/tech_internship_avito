@@ -1,0 +1,10 @@
+package: api
+generate:
+  models: true
+  chi-server: true
+  strict-server: true
+  client: true
+output-options:
+  models: internal/api/models.gen.go
+  server: internal/api/server.gen.go
+  client: internal/api/client.gen.go
